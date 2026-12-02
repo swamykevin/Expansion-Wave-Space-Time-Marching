@@ -1,0 +1,20 @@
+# MATLAB temporary and generated files
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.slxc
+*.mlappinstall
+codegen/
+slprj/
+
+# Generated figures and numerical output
+results/*
+!results/.gitkeep
+*.fig
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
