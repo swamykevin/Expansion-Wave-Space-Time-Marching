@@ -12,6 +12,12 @@ Both methods use the same perfect-gas properties, corner geometry,
 normalization, and downstream sampling procedure. The analytical
 Prandtl-Meyer solution is included as a reference.
 
+## Live Interactive Simulation
+
+[Launch Live Prandtl-Meyer Expansion Simulation](https://swamykevin.github.io/Expansion-Wave-Space-Time-Marching/)
+
+Compare space-marching and pseudo-time-marching MacCormack numerical solvers for supersonic expansion flow directly in your browser, including flow contours, residual histories and analytical Prandtl-Meyer validation, without installing MATLAB.
+
 ## Run
 
 ```matlab
